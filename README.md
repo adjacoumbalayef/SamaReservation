@@ -17,7 +17,7 @@ Zentrales Portal, das mehrere Buchungsplattformen an einem Ort zusammenführt.
 ## Wie man das Projekt startet
 1. Ordner in C:/xampp/htdocs/ legen
 2. Apache und MySQL in XAMPP starten
-3. http://localhost/samareservation öffnen
+3. http://localhost/SamaReservation öffnen
 
 Entwickelt von Adja Coumba Laye Fall.
 
@@ -44,6 +44,6 @@ Portail central pour réunir plusieurs plateformes de réservation au sein d'un 
 ## Comment lancer le projet
 1. Mettre le dossier dans C:/xampp/htdocs/
 2. Démarrer Apache et MySQL dans XAMPP
-3. Ouvrir http://localhost/samareservation
+3. Ouvrir http://localhost/SamaReservation
 
 Développé par Adja Coumba Laye Fall.
