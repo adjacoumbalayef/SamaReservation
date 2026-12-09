@@ -2,6 +2,16 @@
 
 Zentrales Portal, das mehrere Buchungsplattformen an einem Ort zusammenführt.
 
+# Blick
+<img width="1329" height="453" alt="sr1" src="https://github.com/user-attachments/assets/b70310bb-9450-48f7-a8e6-7b3f25623467" />
+<img width="1312" height="642" alt="sr2" src="https://github.com/user-attachments/assets/49b3207e-0b7a-405e-8156-0e210141d325" />
+<img width="1319" height="637" alt="sr3" src="https://github.com/user-attachments/assets/68128d0d-ebac-43e5-8db4-7c25fc2dac1a" />
+<img width="1312" height="609" alt="sr4" src="https://github.com/user-attachments/assets/0cc5f008-6c82-469a-a76c-1b8395953d51" />
+
+
+
+
+
 ## Was macht das Projekt
 - Zentraler Zugang zu SamaBillet, SamaVoyage1 und Goree Express
 - Benutzerbereich: Meine Tickets, Meine Belege und Verlauf
